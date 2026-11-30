@@ -64,4 +64,9 @@ sanitize_git() {
     rm -Rf .git
     echo "Removed $(pwd).git directory before building to appease debuild."
   fi
+  # The .orig.tar.gz is made with "--exclude .git*", so remove every other
+  # .git* file too (e.g. .git-blame-ignore-revs); dpkg-source otherwise sees
+  # it as an unexpected upstream change. debian/ is not in the tarball.
+  find . -path ./debian -prune -o -name '.git*' -prune -print -exec rm -rf {} + \
+    | sed "s|^|Removed $(pwd)/|;s|$| before building to appease debuild.|"
 }
