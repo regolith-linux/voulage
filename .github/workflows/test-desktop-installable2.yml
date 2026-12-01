@@ -103,7 +103,7 @@ jobs:
         run: |
           debian_bullseye=(unstable testing stable release-3_0 release-3_1)
           debian_bookworm=(unstable testing stable release-3_2 release-3_3 release-3_4 release-3_5)
-          debian_trixie=(unstable testing stable release-3_3 release-3_4 release-3_5)
+          debian_trixie=(unstable testing stable release-3_4 release-3_5)
           debian_testing=(unstable testing) # testing is never released
           ubuntu_focal=(unstable testing stable release-3_0 release-3_1)
           ubuntu_jammy=(unstable testing stable release-3_0 release-3_1 release-3_2 release-3_3 release-3_4 release-3_5)
