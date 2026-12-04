@@ -53,4 +53,4 @@ sway-regolith https://github.com/regolith-linux/sway-regolith.git package-sway-v
 trawl https://github.com/regolith-linux/trawl.git master 4b05d2b29e3044b35636e5456daf98a3b4707c56
 whitesur-gtk-theme https://github.com/regolith-linux/WhiteSur-gtk-theme.git debian b15d7ecec2e85edbb7642c3ee76b34cff27d2ee0
 xdg-desktop-portal-regolith https://github.com/regolith-linux/xdg-desktop-portal-regolith.git main 1bb2f0437b0b09b7934c319cf13b25e2e2a68434
-xrescat https://github.com/regolith-linux/xrescat.git master 3e6823bbc6b642ac28865ffbd6b2049c4ac8d336
+xrescat https://github.com/regolith-linux/xrescat.git master 3255d980f5d9c998edd3ffcf7ea2b6b78aa4c51f
