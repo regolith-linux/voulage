@@ -28,7 +28,7 @@ regolith-displayd https://github.com/regolith-linux/regolith-displayd.git master
 regolith-distro-ubuntu https://github.com/regolith-linux/regolith-distro-ubuntu.git main 31f752a1df3dab2c86388d4a1b24c36b6679213e
 regolith-ftue https://github.com/regolith-linux/regolith-ftue.git main a6c44530a77b54e7320916a0d43fbb77f9117e31
 regolith-i3xrocks-config https://github.com/regolith-linux/regolith-i3xrocks-config.git master e7e4e30537927e886ffdd62b343738b3ea6c5774
-regolith-inputd https://github.com/regolith-linux/regolith-inputd.git master e8c2e41d679dad02972c41221a717af435b5cbcf
+regolith-inputd https://github.com/regolith-linux/regolith-inputd.git master bbfa0df97450977f10c9878a5a18a386fdec962f
 regolith-lightdm-config https://github.com/regolith-linux/regolith-lightdm-config.git master 7634eb963138eebeaa5437c0aed8bff59602921c
 regolith-look-default https://github.com/regolith-linux/regolith-look-default.git main 582eec5111b66228bbab77c2c918efbf2773e60d
 regolith-look-extra https://github.com/regolith-linux/regolith-look-extra.git main db0282a17fef8922a4dc820c044ad0dcf887005a
