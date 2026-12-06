@@ -25,9 +25,15 @@ export DEBEMAIL="test@example.com" DEBFULLNAME="test"
 WORK_DIR=$(mktemp -d)
 trap 'rm -rf "$WORK_DIR"' EXIT
 
+# stage_source() calls prune_source() from ext-git.sh, which reads the
+# config at $GIT_REPO_PATH/stage/source-prune.json.
+# shellcheck source=SCRIPTDIR/../ext-git.sh
+source "$SCRIPT_DIR/../ext-git.sh"
 # shellcheck source=SCRIPTDIR/../ext-debian.sh
 source "$SCRIPT_DIR/../ext-debian.sh"
 set +e
+# shellcheck disable=SC2034 # read by prune_source() in ext-git.sh
+GIT_REPO_PATH=$(cd "$SCRIPT_DIR/../../.." && pwd)
 
 FAILED=0
 
@@ -204,7 +210,6 @@ upstream="1.2.2-1-1regolith+git20261026.185700.$SHA"
   PKG_BUILD_PATH=$D PACKAGE_NAME=srcpkg STAGE=unstable CODENAME=resolute LOCAL_BUILD=true
   update_changelog >/dev/null 2>&1
   stage_source >/dev/null 2>&1
-  rm -rf "$D/srcpkg/.git"
   cd "$D" && dpkg-source -b srcpkg >/dev/null 2>&1
 )
 for file in "srcpkg_${upstream}.orig.tar.gz" "srcpkg_${upstream}-resolute.debian.tar.xz" "srcpkg_${upstream}-resolute.dsc"; do

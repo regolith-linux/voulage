@@ -55,18 +55,103 @@ checkout() {
   echo "::endgroup::"
 }
 
-sanitize_git() {
-  if [ -d ".github" ]; then
-    rm -Rf .github
-    echo "Removed $(pwd).github directory before building to appease debuild."
+# prune_source <format> [config]
+#
+# Remove from the package checkout in the current directory the files that the
+# <format> builder must not see: other distros' packaging (Fedora's .copr/,
+# fedora/, .packit.yaml) and git metadata. Run it in stage_source(), before the
+# .orig.tar.gz is made, so that the tarball and the tree debuild builds from
+# never contain them, and after update_changelog(), the last step that needs
+# .git.
+#
+# The patterns are the "remove" list of <format> in [config], by default
+# $GIT_REPO_PATH/stage/source-prune.json. They are bash globs, relative to the
+# checkout root, expanded with globstar, dotglob and nullglob. A match that is a
+# directory is removed with everything in it. debian/ and everything in it are
+# never removed. A pattern that matches nothing is a no-op.
+#
+# Fails, without removing anything, if <format> is empty, the config is missing
+# or invalid, <format> has no "remove" list, or a pattern is absolute or has a
+# ".." component. Fails if a match resolves outside the checkout (through a
+# symlinked directory). A symlink that matches is removed as a link, never
+# followed.
+prune_source() {
+  local format="${1:-}"
+  local config="${2:-${GIT_REPO_PATH:-}/stage/source-prune.json}"
+
+  if [ -z "$format" ]; then
+    echo "Error: prune_source: no packaging format given (is PACKAGE_FORMAT set by the extension?), aborting." >&2
+    return 1
   fi
-  if [ -d ".git" ]; then
-    rm -Rf .git
-    echo "Removed $(pwd).git directory before building to appease debuild."
+  if [ ! -f "$config" ]; then
+    echo "Error: prune_source: config $config not found, aborting." >&2
+    return 1
   fi
-  # The .orig.tar.gz is made with "--exclude .git*", so remove every other
-  # .git* file too (e.g. .git-blame-ignore-revs); dpkg-source otherwise sees
-  # it as an unexpected upstream change. debian/ is not in the tarball.
-  find . -path ./debian -prune -o -name '.git*' -prune -print -exec rm -rf {} + \
-    | sed "s|^|Removed $(pwd)/|;s|$| before building to appease debuild.|"
+  if ! jq -e . "$config" >/dev/null 2>&1; then
+    echo "Error: prune_source: config $config is not valid JSON, aborting." >&2
+    return 1
+  fi
+  if ! jq -e --arg f "$format" '.[$f].remove | type == "array" and all(type == "string")' "$config" >/dev/null 2>&1; then
+    echo "Error: prune_source: config $config has no \"remove\" list of strings for format \"$format\", aborting." >&2
+    return 1
+  fi
+
+  local -a patterns=()
+  local pattern
+  while IFS= read -r pattern; do
+    patterns+=("$pattern")
+  done < <(jq -r --arg f "$format" '.[$f].remove[]' "$config")
+
+  for pattern in "${patterns[@]}"; do
+    if [ -z "$pattern" ] || [[ "$pattern" == /* ]] || [[ "/$pattern/" == */../* ]]; then
+      echo "Error: prune_source: pattern \"$pattern\" for format \"$format\" must be relative to the checkout root, without \"..\", aborting." >&2
+      return 1
+    fi
+  done
+
+  local root
+  root=$(pwd -P)
+
+  local saved_shopt
+  saved_shopt=$(shopt -p globstar dotglob nullglob)
+  shopt -s globstar dotglob nullglob
+
+  local status=0 match parent old_ifs
+  local -a matches
+  for pattern in "${patterns[@]}"; do
+    # Unquoted on purpose, to expand the glob. An empty IFS keeps a pattern
+    # with spaces one word.
+    old_ifs="$IFS"
+    IFS=
+    # shellcheck disable=SC2206
+    matches=($pattern)
+    IFS="$old_ifs"
+
+    for match in "${matches[@]}"; do
+      match="${match#./}"
+      case "$match" in
+        "" | . | ..) continue ;;
+        debian | debian/*) continue ;;
+      esac
+      # Already gone with a directory removed before it.
+      if [ ! -e "$match" ] && [ ! -L "$match" ]; then
+        continue
+      fi
+      if ! parent=$(cd "$(dirname "$match")" 2>/dev/null && pwd -P) ||
+        { [ "$parent" != "$root" ] && [[ "$parent" != "$root"/* ]]; }; then
+        echo "Error: prune_source: $match (pattern \"$pattern\") is outside the checkout $root, aborting." >&2
+        status=1
+        break 2
+      fi
+      # debian/ reached through a symlinked directory.
+      if [ "$parent" == "$root/debian" ] || [[ "$parent" == "$root/debian/"* ]]; then
+        continue
+      fi
+      rm -rf -- "$match"
+      echo "Removed $root/$match before building ($format packaging: \"$pattern\")."
+    done
+  done
+
+  eval "$saved_shopt"
+  return $status
 }

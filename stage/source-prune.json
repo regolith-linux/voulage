@@ -1,0 +1,11 @@
+{
+  "deb": {
+    "remove": [
+      ".copr",
+      "fedora",
+      ".packit.yaml",
+      ".github",
+      "**/.git*"
+    ]
+  }
+}
