@@ -4,6 +4,11 @@ set -e
 set -o errexit
 # Extension for Debian repo and package support
 
+# The packaging format this extension builds: its key in
+# stage/source-prune.json, the list of files prune_source() (ext-git.sh)
+# removes from the checkout before the source is staged.
+PACKAGE_FORMAT=deb
+
 #### Debian specific functions
 
 # Stages that build branch heads instead of release tags (see handle_package()
@@ -92,6 +97,13 @@ stage_source() {
   pushd .
 
   cd "$PKG_BUILD_PATH/$PACKAGE_NAME" || exit
+
+  # Remove other distros' packaging and the git metadata before the
+  # .orig.tar.gz is made: they must not be in it, or in the tree debuild
+  # builds from. update_changelog() has already used .git.
+  echo -e "\033[0;34mRemoving files the $PACKAGE_FORMAT build must not see\033[0m"
+  prune_source "$PACKAGE_FORMAT" || exit 1
+
   debian_package_name=$(dpkg-parsechangelog --show-field Source)
   full_version=$(dpkg-parsechangelog --show-field Version)
   # Debian file names never contain the epoch ("1:2.0-1" -> "2.0-1"), the
@@ -165,9 +177,6 @@ build_src_package() {
   echo "::group::Building source package $PACKAGE_NAME"
   pushd .
   cd "$PKG_BUILD_PATH/$PACKAGE_NAME" || exit
-
-  echo -e "\033[0;34mSanitizing package folder.\033[0m"
-  sanitize_git
 
   echo -e "\033[0;34mBuilding source package.\033[0m"
   sudo apt update

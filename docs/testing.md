@@ -47,6 +47,14 @@ are covered by a script test. It needs `git`, `dpkg-dev` and `devscripts`:
 $ .github/scripts/tests/test-update-changelog.sh
 ```
 
+The files that `prune_source()` in `ext-git.sh` removes from a package checkout
+before the Debian source is staged (see [Source Pruning](source-prune.md)) are
+covered by a script test. It needs `git`, `jq` and `tar`:
+
+```console
+$ .github/scripts/tests/test-prune-source.sh
+```
+
 The targets that `build-deb-v5.yml` holds back from publishing when some of
 its build legs fail (`failed-targets.sh`) are covered too. It needs `jq`:
 
