@@ -49,7 +49,7 @@ regolith-wm-config https://github.com/regolith-linux/regolith-wm-config.git main
 remontoire https://github.com/regolith-linux/remontoire.git master 5a4437086d89ca96c00bc0d704c82395ba0a031a
 solarc-theme https://github.com/regolith-linux/solarc-theme.git master 47f171b6379640c8bbd69d61a60ac917cdc58f59
 sway-audio-idle-inhibit https://github.com/regolith-linux/SwayAudioIdleInhibit.git main c9c604ec6ecda2579b298323ac3b9c72614bfb83
-sway-regolith https://github.com/regolith-linux/sway-regolith.git packaging/v1.11-regolith 12990e2a8a9a9922272a41e195c94b99b776f635
+sway-regolith https://github.com/regolith-linux/sway-regolith.git packaging/v1.11-regolith 1eed68f462d80ebb9d22ed3b1a59e9bf901c9b92
 trawl https://github.com/regolith-linux/trawl.git master 721b595d0c809e3e55888a3bb2042c77b4dad411
 ubiquity-slideshow-regolith https://github.com/regolith-linux/ubiquity-slideshow-regolith.git master 2629889d5adc635052fbeed84dc4ac6e28dbf195
 whitesur-gtk-theme https://github.com/regolith-linux/WhiteSur-gtk-theme.git debian b15d7ecec2e85edbb7642c3ee76b34cff27d2ee0
