@@ -14,7 +14,7 @@ i3-snapshot https://github.com/regolith-linux/i3-snapshot.git master 66d73630e0c
 i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git master 946fdb93cabb97179f452a1aba9402b74ca8f146
 i3status-rs https://github.com/regolith-linux/i3status-rs_debian.git ubuntu/v0.40.0 929cae1ad211ad045c902c3f86b5d79cbae9728e
 i3xrocks https://github.com/regolith-linux/i3xrocks.git master cf7529ca4f7116c96242509a5eaf7b56c5bbb1f0
-ilia https://github.com/regolith-linux/ilia.git main f3e2b4af55c191fe02c6aa51ccbfa07f88203459
+ilia https://github.com/regolith-linux/ilia.git main 0be13b950b92ede1a25b4cff75bc07fa3a32fad3
 lago https://github.com/regolith-linux/lago.git main 57ccba29a9d9ba33da47e589477e92b49e7eafbd
 libtrawldb https://github.com/regolith-linux/libtrawldb.git master 2bf97b8e7b2c7e8b9947e6d83ab288c01a120b02
 nordic https://github.com/regolith-linux/nordic.git main 23a65f7ad675463b7d6077d3745056c2d41ae784
