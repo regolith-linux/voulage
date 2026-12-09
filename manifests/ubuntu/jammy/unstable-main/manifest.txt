@@ -25,7 +25,7 @@ regolith-archive-keyring https://github.com/regolith-linux/regolith-archive-keyr
 regolith-avizo https://github.com/regolith-linux/avizo.git master cd4544559537c04cd19c9403090f54f72a96e941
 regolith-compositor-compton-glx https://github.com/regolith-linux/regolith-compositor-compton-glx.git master 33702b6a05451f8806c1de140a5cca50d5c51a63
 regolith-compositor-none https://github.com/regolith-linux/regolith-compositor-none.git master 7d0396637c4046a2df10a4e1236579365e1ce911
-regolith-compositor-picom-glx https://github.com/regolith-linux/regolith-compositor-picom-glx.git master 5b10b7092f91f707add9e10b0f3a266019931769
+regolith-compositor-picom-glx https://github.com/regolith-linux/regolith-compositor-picom-glx.git master f31cc6558242fd9738852a4c540bd9e106fc1a03
 regolith-compositor-xcompmgr https://github.com/regolith-linux/regolith-compositor-xcompmgr.git master 1d580189e2a10828d1062a41513f24135e5576ba
 regolith-control-center https://github.com/regolith-linux/regolith-control-center.git ubuntu/jammy 7214a88b36267939272e1ebaccf2efa42bbc9b3e
 regolith-default-settings https://github.com/regolith-linux/regolith-default-settings.git main 0c24ec81865211b2e3ae6f47a601155e06cf17c8
