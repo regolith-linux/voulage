@@ -10,7 +10,7 @@ i3-next-workspace https://github.com/regolith-linux/i3-next-workspace.git main 0
 i3-snapshot https://github.com/regolith-linux/i3-snapshot.git master 66d73630e0c39a2f22b6081eb84aa75dc859a4e2
 i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git master 946fdb93cabb97179f452a1aba9402b74ca8f146
 i3xrocks https://github.com/regolith-linux/i3xrocks.git master 214a97212ed348e952111509948e7a4d8d2de78f
-ilia https://github.com/regolith-linux/ilia.git main 0be13b950b92ede1a25b4cff75bc07fa3a32fad3
+ilia https://github.com/regolith-linux/ilia.git main 877b71c40cdea5675a2bb144cf03825e686e4777
 lago https://github.com/regolith-linux/lago.git main 57ccba29a9d9ba33da47e589477e92b49e7eafbd
 nordic https://github.com/regolith-linux/nordic.git main 23a65f7ad675463b7d6077d3745056c2d41ae784
 picom https://github.com/regolith-linux/picom.git main 921769852b6a73618fcf6ac98d86a066c6901933
