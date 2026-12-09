@@ -41,7 +41,7 @@ regolith-look-extra https://github.com/regolith-linux/regolith-look-extra.git ma
 regolith-powerd https://github.com/regolith-linux/regolith-powerd.git master 31752f00f459c4864e790f386aa1723653706f87
 regolith-rofi-config https://github.com/regolith-linux/regolith-rofi-config.git master 19bd73d9310ed4877016a03d628b296c391a00f1
 regolith-rofication https://github.com/regolith-linux/regolith-rofication.git master d737d6c01ff1fb6464a99e5dac9d346efe87f5e9
-regolith-session https://github.com/regolith-linux/regolith-session.git main 36fc357b91ecc9bcbf670d8d7c0d8d3f34d76f59
+regolith-session https://github.com/regolith-linux/regolith-session.git main 4dd916de6231c31faf112805aa14b18cb9d913f0
 regolith-sway-touchpad-gestures https://github.com/regolith-linux/regolith-sway-touchpad-gestures.git main 4409071493a098a0940e9ccaaea02cafda68c41f
 regolith-system-ubuntu https://github.com/regolith-linux/regolith-system-ubuntu.git main 1b34db25bfb582d39d320de705d342ac91b6a6f5
 regolith-unclutter-xfixes https://github.com/regolith-linux/regolith-unclutter-xfixes.git master 1d076599c84cabc6eec315bc303634d75b041399
