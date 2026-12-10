@@ -9,7 +9,7 @@ gruvbox-gtk https://github.com/regolith-linux/gruvbox-gtk.git master 958cb580ed6
 i3-next-workspace https://github.com/regolith-linux/i3-next-workspace.git main 028438dc9558f9699d7429376ff4425412ef3073
 i3-snapshot https://github.com/regolith-linux/i3-snapshot.git master 66d73630e0c39a2f22b6081eb84aa75dc859a4e2
 i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git master 946fdb93cabb97179f452a1aba9402b74ca8f146
-i3status-rs https://github.com/regolith-linux/i3status-rs_debian.git ubuntu/v0.40.0 901c45caf64149be3f6d2fbd4f9ec20cbde36da2
+i3status-rs https://github.com/regolith-linux/i3status-rs_debian.git ubuntu/v0.40.0 93c78070f03855c5dde04c36bbb7065b1c82624b
 i3xrocks https://github.com/regolith-linux/i3xrocks.git master 214a97212ed348e952111509948e7a4d8d2de78f
 ilia https://github.com/regolith-linux/ilia.git main 877b71c40cdea5675a2bb144cf03825e686e4777
 lago https://github.com/regolith-linux/lago.git main 57ccba29a9d9ba33da47e589477e92b49e7eafbd
