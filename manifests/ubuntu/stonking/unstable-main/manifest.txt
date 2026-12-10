@@ -24,7 +24,7 @@ regolith-compositor-picom-glx https://github.com/regolith-linux/regolith-composi
 regolith-compositor-xcompmgr https://github.com/regolith-linux/regolith-compositor-xcompmgr.git master 1d580189e2a10828d1062a41513f24135e5576ba
 regolith-default-settings https://github.com/regolith-linux/regolith-default-settings.git main 0c24ec81865211b2e3ae6f47a601155e06cf17c8
 regolith-desktop https://github.com/regolith-linux/regolith-desktop.git main 1f6254861a8123fd99c3ec2bdc2122379ce5c00c
-regolith-displayd https://github.com/regolith-linux/regolith-displayd.git master 573ea9d3e13d1e518d3fe475775274cde096d848
+regolith-displayd https://github.com/regolith-linux/regolith-displayd.git master 14ef11775bc131ed4038a89a29ec4d2c92bdf834
 regolith-distro-ubuntu https://github.com/regolith-linux/regolith-distro-ubuntu.git main 31f752a1df3dab2c86388d4a1b24c36b6679213e
 regolith-ftue https://github.com/regolith-linux/regolith-ftue.git main a6c44530a77b54e7320916a0d43fbb77f9117e31
 regolith-i3xrocks-config https://github.com/regolith-linux/regolith-i3xrocks-config.git master e7e4e30537927e886ffdd62b343738b3ea6c5774
