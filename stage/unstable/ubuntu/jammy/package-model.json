@@ -13,6 +13,7 @@
       "ref": "ubuntu/jammy",
       "source": "https://github.com/regolith-linux/regolith-control-center.git"
     },
+    "regolith-doctor": null,
     "regolith-session": {
       "ref": "debian-bookworm",
       "source": "https://github.com/regolith-linux/regolith-session.git"
