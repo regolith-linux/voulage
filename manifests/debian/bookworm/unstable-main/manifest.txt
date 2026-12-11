@@ -26,7 +26,7 @@ regolith-default-settings https://github.com/regolith-linux/regolith-default-set
 regolith-desktop https://github.com/regolith-linux/regolith-desktop.git main 1f6254861a8123fd99c3ec2bdc2122379ce5c00c
 regolith-distro-ubuntu https://github.com/regolith-linux/regolith-distro-ubuntu.git main d8e40da746e58ad66672b776306aecdb3b7a6922
 regolith-ftue https://github.com/regolith-linux/regolith-ftue.git main a6c44530a77b54e7320916a0d43fbb77f9117e31
-regolith-i3xrocks-config https://github.com/regolith-linux/regolith-i3xrocks-config.git master e7e4e30537927e886ffdd62b343738b3ea6c5774
+regolith-i3xrocks-config https://github.com/regolith-linux/regolith-i3xrocks-config.git master 86a03258498ef4397459868060835cc574e8cfa1
 regolith-lightdm-config https://github.com/regolith-linux/regolith-lightdm-config.git master 7634eb963138eebeaa5437c0aed8bff59602921c
 regolith-look-default https://github.com/regolith-linux/regolith-look-default.git main 72626c91712f8ea6e6923f4af451546d629ce952
 regolith-look-extra https://github.com/regolith-linux/regolith-look-extra.git main db0282a17fef8922a4dc820c044ad0dcf887005a
