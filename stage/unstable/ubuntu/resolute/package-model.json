@@ -2,6 +2,10 @@
   "packages": {
     "fonts-jetbrains-mono": null,
     "fonts-materialdesignicons-webfont": null,
+    "gnome-flashback": {
+      "ref": "regolith",
+      "source": "https://github.com/regolith-linux/gnome-flashback.git"
+    },
     "gtklock": null,
     "i3status-rs": {
       "ref": "ubuntu/v0.40.0",
