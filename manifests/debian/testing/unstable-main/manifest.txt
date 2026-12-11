@@ -28,7 +28,7 @@ regolith-compositor-none https://github.com/regolith-linux/regolith-compositor-n
 regolith-compositor-picom-glx https://github.com/regolith-linux/regolith-compositor-picom-glx.git master 73bc31e6988122fa80384816bcc72e75aa85dc6b
 regolith-compositor-xcompmgr https://github.com/regolith-linux/regolith-compositor-xcompmgr.git master 1d580189e2a10828d1062a41513f24135e5576ba
 regolith-control-center https://github.com/regolith-linux/regolith-control-center.git regolith/49 da86e44f71964fb57d542290fcbce8a2952a1924
-regolith-default-settings https://github.com/regolith-linux/regolith-default-settings.git main 0c24ec81865211b2e3ae6f47a601155e06cf17c8
+regolith-default-settings https://github.com/regolith-linux/regolith-default-settings.git main 37c4c9f6c726141bd80a1f0b073f822886acffd1
 regolith-desktop https://github.com/regolith-linux/regolith-desktop.git main 1f6254861a8123fd99c3ec2bdc2122379ce5c00c
 regolith-displayd https://github.com/regolith-linux/regolith-displayd.git master 15e3763b3c55ae07ff58515a4329e49d44617163
 regolith-distro-ubuntu https://github.com/regolith-linux/regolith-distro-ubuntu.git main d8e40da746e58ad66672b776306aecdb3b7a6922
