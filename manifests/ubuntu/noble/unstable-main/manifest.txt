@@ -54,4 +54,4 @@ trawl https://github.com/regolith-linux/trawl.git master d643f37f1306bbf04882775
 ubiquity-slideshow-regolith https://github.com/regolith-linux/ubiquity-slideshow-regolith.git master 2629889d5adc635052fbeed84dc4ac6e28dbf195
 whitesur-gtk-theme https://github.com/regolith-linux/WhiteSur-gtk-theme.git debian b15d7ecec2e85edbb7642c3ee76b34cff27d2ee0
 xdg-desktop-portal-regolith https://github.com/regolith-linux/xdg-desktop-portal-regolith.git release/1.18-systemd 0a101a506a78a31d7c9a1ff9236cc8403213fcaf
-xrescat https://github.com/regolith-linux/xrescat.git master 2ad2ac53a1e9916b064a11afa75623e018fba0f3
+xrescat https://github.com/regolith-linux/xrescat.git master 4d22a8e885ca1f7b2426662ddfe68b88734907e5
