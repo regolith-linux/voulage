@@ -121,7 +121,7 @@
       "source": "https://github.com/regolith-linux/regolith-distro-ubuntu.git"
     },
     "regolith-doctor": {
-      "ref": "v0.1.1",
+      "ref": "v0.1.2",
       "source": "https://github.com/regolith-linux/regolith-doctor.git"
     },
     "regolith-ftue": {
