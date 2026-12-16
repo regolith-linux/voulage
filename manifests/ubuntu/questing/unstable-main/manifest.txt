@@ -52,6 +52,6 @@ sway-audio-idle-inhibit https://github.com/regolith-linux/SwayAudioIdleInhibit.g
 sway-regolith https://github.com/regolith-linux/sway-regolith.git packaging/v1.10-regolith 78324052051637ffc1e5eb0eefe06bc1af900c8c
 trawl https://github.com/regolith-linux/trawl.git master d643f37f1306bbf0488277530253ff5e4830ac54
 ubiquity-slideshow-regolith https://github.com/regolith-linux/ubiquity-slideshow-regolith.git master 2629889d5adc635052fbeed84dc4ac6e28dbf195
-whitesur-gtk-theme https://github.com/regolith-linux/WhiteSur-gtk-theme.git debian b15d7ecec2e85edbb7642c3ee76b34cff27d2ee0
+whitesur-gtk-theme https://github.com/regolith-linux/WhiteSur-gtk-theme.git debian b3081eeb741700acfc8875a02224670b482a4c5c
 xdg-desktop-portal-regolith https://github.com/regolith-linux/xdg-desktop-portal-regolith.git main 6c15ba6a2872e1da122680e1975c5104f8d5ee80
 xrescat https://github.com/regolith-linux/xrescat.git master 4d22a8e885ca1f7b2426662ddfe68b88734907e5
