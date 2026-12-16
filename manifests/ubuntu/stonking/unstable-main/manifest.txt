@@ -14,7 +14,7 @@ i3xrocks https://github.com/regolith-linux/i3xrocks.git master d47cfc5460bbf4a9f
 ilia https://github.com/regolith-linux/ilia.git main 8f9409970c4bd0a9ed78a6fe774f300b7440780a
 lago https://github.com/regolith-linux/lago.git main 9b06df2e3eacb4f0feb0dfcddd0352acd37df27e
 libtrawldb https://github.com/regolith-linux/libtrawldb.git master 2b5c07a223d701bd5fbf40ac9232f62a6abd0d5a
-nordic https://github.com/regolith-linux/nordic.git main 23a65f7ad675463b7d6077d3745056c2d41ae784
+nordic https://github.com/regolith-linux/nordic.git main 5322eda25bcb294598ccfcec6a82b619d3c69edb
 plymouth-theme-regolith https://github.com/regolith-linux/plymouth-theme-regolith.git master 942ee448d81175e518190ddcfa5e5e28aa081cc2
 regolith-archive-keyring https://github.com/regolith-linux/regolith-archive-keyring.git main 4416a8d0aac2da17730155547760d189b3bf6dd5
 regolith-avizo https://github.com/regolith-linux/avizo.git master cd4544559537c04cd19c9403090f54f72a96e941
