@@ -40,7 +40,7 @@ regolith-session https://github.com/regolith-linux/regolith-session.git main e5b
 regolith-sway-touchpad-gestures https://github.com/regolith-linux/regolith-sway-touchpad-gestures.git main 4409071493a098a0940e9ccaaea02cafda68c41f
 regolith-system-ubuntu https://github.com/regolith-linux/regolith-system-ubuntu.git main cfa80911a1fb3e3cf9df66a6b5dcaaba4612e4d5
 regolith-unclutter-xfixes https://github.com/regolith-linux/regolith-unclutter-xfixes.git master 1d076599c84cabc6eec315bc303634d75b041399
-regolith-wm-config https://github.com/regolith-linux/regolith-wm-config.git main 58ba9a420ef510b88b7b67656dc2bcd9d9b7b1e6
+regolith-wm-config https://github.com/regolith-linux/regolith-wm-config.git main 0c48593a0d3a29f5a36102b32ec061a183596811
 remontoire https://github.com/regolith-linux/remontoire.git master 5a4437086d89ca96c00bc0d704c82395ba0a031a
 solarc-theme https://github.com/regolith-linux/solarc-theme.git master 47f171b6379640c8bbd69d61a60ac917cdc58f59
 sway-audio-idle-inhibit https://github.com/regolith-linux/SwayAudioIdleInhibit.git main 171c58225d6ecbccfbf5fcd323db1a4bec7ebda0
