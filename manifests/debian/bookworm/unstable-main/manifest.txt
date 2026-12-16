@@ -11,7 +11,7 @@ i3-snapshot https://github.com/regolith-linux/i3-snapshot.git master 66d73630e0c
 i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git master b835acbb33271e79f6f6041f55b5211975f8a796
 i3xrocks https://github.com/regolith-linux/i3xrocks.git master d47cfc5460bbf4a9f95592d9f40808eebabcee7d
 ilia https://github.com/regolith-linux/ilia.git main 8f9409970c4bd0a9ed78a6fe774f300b7440780a
-lago https://github.com/regolith-linux/lago.git main 9b06df2e3eacb4f0feb0dfcddd0352acd37df27e
+lago https://github.com/regolith-linux/lago.git main 3fad11a22d34a6786d3e2b174de5806323f74c88
 nordic https://github.com/regolith-linux/nordic.git main 5322eda25bcb294598ccfcec6a82b619d3c69edb
 picom https://github.com/regolith-linux/picom.git main 921769852b6a73618fcf6ac98d86a066c6901933
 plymouth-theme-regolith https://github.com/regolith-linux/plymouth-theme-regolith.git master 942ee448d81175e518190ddcfa5e5e28aa081cc2
