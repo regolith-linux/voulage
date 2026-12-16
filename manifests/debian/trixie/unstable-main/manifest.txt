@@ -39,7 +39,7 @@ regolith-inputd https://github.com/regolith-linux/regolith-inputd.git master 759
 regolith-lightdm-config https://github.com/regolith-linux/regolith-lightdm-config.git master 5fb578eb69469b21156b0a62df9342d2964563b5
 regolith-look-default https://github.com/regolith-linux/regolith-look-default.git main 3949aabd069250a0db7244bf0c605983bae6817b
 regolith-look-extra https://github.com/regolith-linux/regolith-look-extra.git main 25fc88df1ebcb961a168611bc9b4dda941d5d588
-regolith-powerd https://github.com/regolith-linux/regolith-powerd.git master 415d3a2a7d778a9d19d459219a8f984e9ee60f85
+regolith-powerd https://github.com/regolith-linux/regolith-powerd.git master b193e3539edf1476a34534b693d3d8e1dc72baa7
 regolith-rofi-config https://github.com/regolith-linux/regolith-rofi-config.git master 19bd73d9310ed4877016a03d628b296c391a00f1
 regolith-rofication https://github.com/regolith-linux/regolith-rofication.git master d737d6c01ff1fb6464a99e5dac9d346efe87f5e9
 regolith-session https://github.com/regolith-linux/regolith-session.git main e5b9c56826762945f62653e4c45493d3d64028a2
