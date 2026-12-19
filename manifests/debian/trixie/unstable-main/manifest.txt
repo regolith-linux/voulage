@@ -13,7 +13,7 @@ i3-next-workspace https://github.com/regolith-linux/i3-next-workspace.git main 6
 i3-snapshot https://github.com/regolith-linux/i3-snapshot.git master 4cdb7c12d087e5a28f3d62f06b47ce97817c4c09
 i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git master b835acbb33271e79f6f6041f55b5211975f8a796
 i3status-rs https://github.com/regolith-linux/i3status-rs_debian.git ubuntu/v0.22.0 83bbc719b5edf031f71e66662e0cff165a1b16c5
-i3xrocks https://github.com/regolith-linux/i3xrocks.git master 71e0a24f04c8a43883b29439d98cfcb8cac9e201
+i3xrocks https://github.com/regolith-linux/i3xrocks.git master 76301b3a4f390280e5ed454cab3683bb307f72ad
 ilia https://github.com/regolith-linux/ilia.git main 78f048b792606756b7a9ce0701aa3814d0d01920
 lago https://github.com/regolith-linux/lago.git main 6f4870d13bde69276ea9da38c1e15cc2584e8c23
 libtrawldb https://github.com/regolith-linux/libtrawldb.git master 2b5c07a223d701bd5fbf40ac9232f62a6abd0d5a
