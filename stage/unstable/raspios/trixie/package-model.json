@@ -1,0 +1,27 @@
+{
+  "packages": {
+    "gtklock": null,
+    "i3status-rs": {
+      "ref": "ubuntu/v0.22.0",
+      "source": "https://github.com/regolith-linux/i3status-rs_debian.git"
+    },
+    "regolith-control-center": {
+      "ref": "regolith/48",
+      "source": "https://github.com/regolith-linux/regolith-control-center.git"
+    },
+    "regolith-debootstick-setup": {
+      "ref": "main",
+      "source": "https://github.com/regolith-linux/regolith-debootstick-setup.git"
+    },
+    "regolith-distro-ubuntu": null,
+    "regolith-system-raspios": {
+      "ref": "main",
+      "source": "https://github.com/joemoongit/regolith-system-raspios.git"
+    },
+    "regolith-system-ubuntu": null,
+    "sway-regolith": {
+      "ref": "packaging/v1.10-regolith",
+      "source": "https://github.com/regolith-linux/sway-regolith.git"
+    }
+  }
+}
