@@ -137,7 +137,7 @@
       "source": "https://github.com/regolith-linux/regolith-lightdm-config.git"
     },
     "regolith-look-default": {
-      "ref": "v0.9.0",
+      "ref": "v0.9.1",
       "source": "https://github.com/regolith-linux/regolith-look-default.git"
     },
     "regolith-look-extra": {
