@@ -216,7 +216,9 @@ jobs:
   build:
     runs-on: ${{ fromJSON(needs.matrix-builder.outputs.runners)[matrix.arch] }}
     needs: matrix-builder
-    container: "ghcr.io/regolith-linux/ci-${{ matrix.distro }}:${{ matrix.codename }}-${{ matrix.arch }}"
+    # Raspberry Pi OS builds in the Debian image of the same codename; stage/<stage>/raspios/setup.sh
+    # adds the Raspberry Pi archive on top.
+    container: "ghcr.io/regolith-linux/ci-${{ matrix.distro == 'raspios' && 'debian' || matrix.distro }}:${{ matrix.codename }}-${{ matrix.arch }}"
     strategy:
       fail-fast: false
       matrix:
