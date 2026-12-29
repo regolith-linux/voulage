@@ -120,6 +120,10 @@
       "ref": "main",
       "source": "https://github.com/regolith-linux/regolith-distro-ubuntu.git"
     },
+    "regolith-doctor": {
+      "ref": "main",
+      "source": "https://github.com/regolith-linux/regolith-doctor.git"
+    },
     "regolith-ftue": {
       "ref": "main",
       "source": "https://github.com/regolith-linux/regolith-ftue.git"
