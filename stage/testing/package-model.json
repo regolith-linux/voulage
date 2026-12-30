@@ -173,7 +173,7 @@
       "source": "https://github.com/regolith-linux/regolith-wm-config.git"
     },
     "solarc-theme": {
-      "ref": "v800c997-5",
+      "ref": "v800c997-6",
       "source": "https://github.com/regolith-linux/solarc-theme.git"
     },
     "sway-audio-idle-inhibit": {
