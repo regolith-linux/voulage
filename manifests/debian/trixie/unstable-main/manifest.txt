@@ -26,7 +26,7 @@ regolith-avizo https://github.com/regolith-linux/avizo.git master 43d43e0a767ae3
 regolith-compositor-compton-glx https://github.com/regolith-linux/regolith-compositor-compton-glx.git master 33702b6a05451f8806c1de140a5cca50d5c51a63
 regolith-compositor-none https://github.com/regolith-linux/regolith-compositor-none.git master e32b0968b02af2628d69517acb72050fbccd1763
 regolith-compositor-picom-glx https://github.com/regolith-linux/regolith-compositor-picom-glx.git master 0e4734bc6f7bbe134440ad1602a38a72928068a3
-regolith-compositor-xcompmgr https://github.com/regolith-linux/regolith-compositor-xcompmgr.git master 1d580189e2a10828d1062a41513f24135e5576ba
+regolith-compositor-xcompmgr https://github.com/regolith-linux/regolith-compositor-xcompmgr.git master 60d48f44c242447d4dde8f34b72e3520228a5357
 regolith-control-center https://github.com/regolith-linux/regolith-control-center.git regolith/48 183949d7998ccc975739f010d71b8c5b78a87b59
 regolith-debootstick-setup https://github.com/regolith-linux/regolith-debootstick-setup.git main d4119787ce85e237e6fb20eabbce3f98eab39be0
 regolith-default-settings https://github.com/regolith-linux/regolith-default-settings.git main c14183cff38a97a1b02f9b75ad638ee8ad365399
