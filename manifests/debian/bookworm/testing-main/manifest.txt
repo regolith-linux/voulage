@@ -8,7 +8,7 @@ fonts-source-code-pro-ttf https://github.com/regolith-linux/fonts-source-code-pr
 gruvbox-gtk https://github.com/regolith-linux/gruvbox-gtk.git v1.0.2-2 4a9245ccf8fb13b1976ec20926b0a7f775f1396e
 i3-next-workspace https://github.com/regolith-linux/i3-next-workspace.git v1.0.8-1 bdf7b555e471385d7b48477ea02953f4ce86a844
 i3-snapshot https://github.com/regolith-linux/i3-snapshot.git v1.1.1 aa66dc47cb3e63c42453c0e7d440370c51c11f58
-i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git v0.4.6 9b85e1f59198e19a85eea898c83be0126953c17e
+i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git v0.4.7 2625547b1778d2d645ff17c7762cf7e9cd9f6576
 i3xrocks https://github.com/regolith-linux/i3xrocks.git v1.3.7 cf7529ca4f7116c96242509a5eaf7b56c5bbb1f0
 ilia https://github.com/regolith-linux/ilia.git v0.20.1 b13a31607e972411fe824ac75cc59d362609ff98
 lago https://github.com/regolith-linux/lago.git v0.2.1-1 797e1ddeb5109f819295696d3b2bbbfcfd083cd6
