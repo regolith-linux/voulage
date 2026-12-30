@@ -50,7 +50,7 @@ remontoire https://github.com/regolith-linux/remontoire.git master 5a4437086d89c
 solarc-theme https://github.com/regolith-linux/solarc-theme.git master 6b5a5be5de8621c5d651de4a453aa870d60296b5
 sway-audio-idle-inhibit https://github.com/regolith-linux/SwayAudioIdleInhibit.git main 3d1bcc0d4c54f63708c217ec5410e632c52e1b01
 sway-regolith https://github.com/regolith-linux/sway-regolith.git packaging/v1.11-regolith a03ccf28013d5fc57030fad492bd84264d05ca26
-trawl https://github.com/regolith-linux/trawl.git master 9e1a96a977e5fc96fd2d86a22605890992eca700
+trawl https://github.com/regolith-linux/trawl.git master 3b4930285923c094303a6fa1026778e956fb8364
 ubiquity-slideshow-regolith https://github.com/regolith-linux/ubiquity-slideshow-regolith.git master 2629889d5adc635052fbeed84dc4ac6e28dbf195
 whitesur-gtk-theme https://github.com/regolith-linux/WhiteSur-gtk-theme.git debian b3081eeb741700acfc8875a02224670b482a4c5c
 xdg-desktop-portal-regolith https://github.com/regolith-linux/xdg-desktop-portal-regolith.git main e96ac36f611eb70d7721a7a397f260578d0b5414
