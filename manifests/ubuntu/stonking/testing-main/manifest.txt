@@ -14,7 +14,7 @@ ilia https://github.com/regolith-linux/ilia.git v0.20.1 b13a31607e972411fe824ac7
 lago https://github.com/regolith-linux/lago.git v0.2.1-1 797e1ddeb5109f819295696d3b2bbbfcfd083cd6
 libtrawldb https://github.com/regolith-linux/libtrawldb.git v0.1.2-1 8273599679b1e844512c395fc528be985f5f285f
 nordic https://github.com/regolith-linux/nordic.git v2.2.0+git20260723-2 7386ab2d5790535c492006e61355b018732a5f29
-plymouth-theme-regolith https://github.com/regolith-linux/plymouth-theme-regolith.git v1.2.3 860a62bb530577ada9c0f43a6a2310cd8ac44c9b
+plymouth-theme-regolith https://github.com/regolith-linux/plymouth-theme-regolith.git v1.2.3-1 8ad85503cb16d39c4168df2b5f27dd910d967b36
 regolith-archive-keyring https://github.com/regolith-linux/regolith-archive-keyring.git v0.1.0 4416a8d0aac2da17730155547760d189b3bf6dd5
 regolith-avizo https://github.com/regolith-linux/avizo.git v0.1.8 67d0454a21ca45b63ab1da6ee47e92de18712440
 regolith-compositor-compton-glx https://github.com/regolith-linux/regolith-compositor-compton-glx.git v1.2.4 33702b6a05451f8806c1de140a5cca50d5c51a63
