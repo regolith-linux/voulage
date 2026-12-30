@@ -73,7 +73,7 @@
       "source": "https://github.com/regolith-linux/picom.git"
     },
     "plymouth-theme-regolith": {
-      "ref": "v1.2.3",
+      "ref": "v1.2.3-1",
       "source": "https://github.com/regolith-linux/plymouth-theme-regolith.git"
     },
     "regolith-archive-keyring": {
