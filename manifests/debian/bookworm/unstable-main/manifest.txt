@@ -6,7 +6,7 @@ fonts-materialdesignicons-webfont https://github.com/regolith-linux/fonts-materi
 fonts-nerd-fonts https://github.com/regolith-linux/fonts-nerd-fonts.git debian 303c3f4a65ce66bb4eff42e4899b39e34c930418
 fonts-source-code-pro-ttf https://github.com/regolith-linux/fonts-source-code-pro-ttf.git main fac2ee22cfc1a683fc0138c0d0c0c2e7e53ca8d7
 gruvbox-gtk https://github.com/regolith-linux/gruvbox-gtk.git master c7e0c8e3002898911ab2841c23e4eb2a8e46701d
-i3-next-workspace https://github.com/regolith-linux/i3-next-workspace.git main 65baaa95e8c894ed53291f5b618b96b5b55f6602
+i3-next-workspace https://github.com/regolith-linux/i3-next-workspace.git main bdf7b555e471385d7b48477ea02953f4ce86a844
 i3-snapshot https://github.com/regolith-linux/i3-snapshot.git master 4cdb7c12d087e5a28f3d62f06b47ce97817c4c09
 i3-swap-focus https://github.com/regolith-linux/i3-swap-focus.git master b835acbb33271e79f6f6041f55b5211975f8a796
 i3xrocks https://github.com/regolith-linux/i3xrocks.git master 76301b3a4f390280e5ed454cab3683bb307f72ad
